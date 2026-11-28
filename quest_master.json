@@ -141,7 +141,7 @@
         "image_references": [],
         "published": true,
         "created_at": "2026-08-27T03:05:51+00:00",
-        "updated_at": "2026-11-20T22:35:53+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_a79fff2f25d5fa2d",
@@ -337,7 +337,7 @@
         "image_references": [],
         "published": true,
         "created_at": "2026-08-27T03:05:51+00:00",
-        "updated_at": "2026-11-20T22:35:53+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_2f1b11b9ac1dd484",
@@ -364,7 +364,7 @@
         ],
         "published": true,
         "created_at": "2026-08-27T03:05:51+00:00",
-        "updated_at": "2026-11-20T22:35:53+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_77a98cb6245a8979",
@@ -1350,7 +1350,7 @@
         ],
         "published": true,
         "created_at": "2026-08-27T12:18:22+00:00",
-        "updated_at": "2026-11-20T22:35:53+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_9fa66c036602824e",
@@ -2055,7 +2055,7 @@
         "image_references": [],
         "published": true,
         "created_at": "2026-09-01T23:13:57+00:00",
-        "updated_at": "2026-11-20T22:35:53+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_b3e5160c29a893e8",
@@ -2383,7 +2383,7 @@
         "image_references": [],
         "published": true,
         "created_at": "2026-09-02T03:04:33+00:00",
-        "updated_at": "2026-11-20T22:35:53+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_72e9479e35df9751",
@@ -3571,7 +3571,7 @@
         "image_references": [],
         "published": true,
         "created_at": "2026-09-11T06:22:26+00:00",
-        "updated_at": "2026-11-20T22:35:53+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_31feb68888675ca2",
@@ -3679,7 +3679,7 @@
         "image_references": [],
         "published": true,
         "created_at": "2026-09-11T06:22:26+00:00",
-        "updated_at": "2026-11-20T22:35:53+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_e5879112318401db",
@@ -3931,7 +3931,7 @@
         "image_references": [],
         "published": true,
         "created_at": "2026-09-11T06:22:26+00:00",
-        "updated_at": "2026-11-20T22:35:53+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_378fd2bde05ab1cd",
@@ -4718,12 +4718,12 @@
         "group_name": "",
         "availability_type": "時間指定",
         "period_end_date": "",
-        "source_type": "manual",
+        "source_type": "verified",
         "source_url": "",
         "image_references": [],
         "published": true,
         "created_at": "2026-09-12T01:05:43+00:00",
-        "updated_at": "2026-09-12T01:05:43+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_08ab27622962a01b",
@@ -5420,12 +5420,12 @@
         "group_name": "",
         "availability_type": "時間指定",
         "period_end_date": "",
-        "source_type": "manual",
+        "source_type": "verified",
         "source_url": "",
         "image_references": [],
         "published": true,
         "created_at": "2026-09-12T02:16:11+00:00",
-        "updated_at": "2026-09-12T22:09:07+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_9fba162603eb1776",
@@ -7022,12 +7022,12 @@
         "group_name": "",
         "availability_type": "時間指定",
         "period_end_date": "",
-        "source_type": "manual",
+        "source_type": "verified",
         "source_url": "",
         "image_references": [],
         "published": true,
         "created_at": "2026-09-12T23:06:08+00:00",
-        "updated_at": "2026-09-12T23:06:08+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_572f8b564ac5a7b6",
@@ -7814,12 +7814,12 @@
         "group_name": "",
         "availability_type": "時間指定",
         "period_end_date": "",
-        "source_type": "manual",
+        "source_type": "verified",
         "source_url": "",
         "image_references": [],
         "published": true,
         "created_at": "2026-09-13T06:43:06+00:00",
-        "updated_at": "2026-09-13T06:43:06+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_96b1a68eedd9b9fa",
@@ -8732,12 +8732,12 @@
         "group_name": "",
         "availability_type": "時間指定",
         "period_end_date": "",
-        "source_type": "manual",
+        "source_type": "verified",
         "source_url": "",
         "image_references": [],
         "published": true,
         "created_at": "2026-09-13T07:21:28+00:00",
-        "updated_at": "2026-09-13T07:21:28+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_9a52dc62b06fc7eb",
@@ -9128,12 +9128,12 @@
         "group_name": "",
         "availability_type": "時間指定",
         "period_end_date": "",
-        "source_type": "manual",
+        "source_type": "verified",
         "source_url": "",
         "image_references": [],
         "published": true,
         "created_at": "2026-09-13T07:36:08+00:00",
-        "updated_at": "2026-09-13T07:36:08+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_5c4c514daa69a252",
@@ -10316,12 +10316,12 @@
         "group_name": "",
         "availability_type": "時間指定",
         "period_end_date": "",
-        "source_type": "manual",
+        "source_type": "verified",
         "source_url": "",
         "image_references": [],
         "published": true,
         "created_at": "2026-09-13T07:52:18+00:00",
-        "updated_at": "2026-09-13T07:52:18+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_f1f2f7d4cb82b3c0",
@@ -11720,12 +11720,12 @@
         "group_name": "",
         "availability_type": "時間指定",
         "period_end_date": "",
-        "source_type": "manual",
+        "source_type": "verified",
         "source_url": "",
         "image_references": [],
         "published": true,
         "created_at": "2026-09-13T08:23:51+00:00",
-        "updated_at": "2026-09-13T08:23:51+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_922bf5b5161868d0",
@@ -12350,12 +12350,12 @@
         "group_name": "",
         "availability_type": "時間指定",
         "period_end_date": "",
-        "source_type": "manual",
+        "source_type": "verified",
         "source_url": "",
         "image_references": [],
         "published": true,
         "created_at": "2026-09-13T09:50:48+00:00",
-        "updated_at": "2026-09-13T09:50:48+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_7ec0f2b1d47eddf0",
@@ -12980,12 +12980,12 @@
         "group_name": "",
         "availability_type": "時間指定",
         "period_end_date": "",
-        "source_type": "manual",
+        "source_type": "verified",
         "source_url": "",
         "image_references": [],
         "published": true,
         "created_at": "2026-09-13T09:57:30+00:00",
-        "updated_at": "2026-09-13T09:57:30+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_35dc8b35b0d815ed",
@@ -15050,12 +15050,12 @@
         "group_name": "",
         "availability_type": "時間指定",
         "period_end_date": "",
-        "source_type": "manual",
+        "source_type": "verified",
         "source_url": "",
         "image_references": [],
         "published": true,
         "created_at": "2026-09-13T23:16:42+00:00",
-        "updated_at": "2026-09-13T23:16:42+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_cf46e4eb467441b6",
@@ -15302,12 +15302,12 @@
         "group_name": "",
         "availability_type": "時間指定",
         "period_end_date": "",
-        "source_type": "manual",
+        "source_type": "verified",
         "source_url": "",
         "image_references": [],
         "published": true,
         "created_at": "2026-09-13T23:26:33+00:00",
-        "updated_at": "2026-09-13T23:26:33+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_1825ba8946700793",
@@ -17305,7 +17305,7 @@
         "image_references": [],
         "published": true,
         "created_at": "2026-09-14T05:36:16+00:00",
-        "updated_at": "2026-11-20T22:35:53+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_7b11f4e092146298",
@@ -18691,7 +18691,7 @@
         "image_references": [],
         "published": true,
         "created_at": "2026-11-01T01:06:39+00:00",
-        "updated_at": "2026-11-20T22:35:53+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_194007d6de86d1e1",
@@ -18727,7 +18727,7 @@
         "image_references": [],
         "published": true,
         "created_at": "2026-11-01T01:06:39+00:00",
-        "updated_at": "2026-11-20T22:35:53+00:00"
+        "updated_at": "2026-11-28T00:52:55+00:00"
     },
     {
         "quest_id": "quest_a41716b7e37626c7",
