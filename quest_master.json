@@ -18944,5 +18944,23 @@
         "published": true,
         "created_at": "2026-11-19T13:20:29+00:00",
         "updated_at": "2026-11-20T22:35:53+00:00"
+    },
+    {
+        "quest_id": "quest_f041cc7242e97b33",
+        "name": "クリスメイト",
+        "name_reading": "",
+        "quest_name": "",
+        "attribute": "火",
+        "difficulty": "究極",
+        "category": "イベント・期間限定",
+        "group_name": "",
+        "availability_type": "時間指定",
+        "period_end_date": "2026-12-18",
+        "source_type": "manual",
+        "source_url": "",
+        "image_references": [],
+        "published": true,
+        "created_at": "2026-11-28T01:03:34+00:00",
+        "updated_at": "2026-11-28T01:03:34+00:00"
     }
 ]
